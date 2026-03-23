@@ -1,0 +1,53 @@
+# Student Registration Status Checker
+
+## Author Information
+
+Name: [Your Name]
+Course: [Your Course Name]
+Institution: United States International University-Africa (USIU-A)
+
+## Purpose of the Project
+
+This project demonstrates how a simple student registration status checker can be implemented using four different programming languages: Python, Java, JavaScript, and C. The program evaluates whether a student has exceeded the recommended number of academic units.
+
+## Project Description
+
+The system prompts the user to input the student’s name and the number of registered units. Based on the input, the program determines whether the student is within the acceptable limit or has exceeded it.
+
+* If units ≤ 7 → Registration Accepted
+* If units > 7 → Overload – Approval Required
+
+## How to Run the Programs
+
+### Python
+
+Run:
+python student_checker.py
+
+### Java
+
+Compile and run:
+javac StudentChecker.java
+java StudentChecker
+
+### JavaScript (Node.js)
+
+Run:
+node studentChecker.js
+
+### C
+
+Compile and run:
+gcc student_checker.c -o checker
+./checker
+
+## Features Demonstrated
+
+* Conditional statements (if-else)
+* User input handling
+* Output formatting
+* Cross-language implementation
+
+## Conclusion
+
+This project highlights the similarities and differences in implementing the same logic across multiple programming languages. It provides insight into syntax, structure, and execution in each language.

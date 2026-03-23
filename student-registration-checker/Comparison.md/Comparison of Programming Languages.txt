@@ -1,0 +1,29 @@
+# Comparison of Programming Languages
+
+## Introduction
+
+This document provides a comparison of Python, Java, JavaScript, and C based on their implementation of a student registration status checker. The comparison focuses on readability, performance, ease of use, and input handling.
+
+## Readability
+
+Python is the most readable language due to its simple and concise syntax. Java is more verbose, requiring more lines of code to perform the same task. C is less readable due to its low-level nature, while JavaScript is moderately readable but depends on the environment.
+
+## Ease of Use
+
+Python is the easiest language for beginners because of its straightforward syntax. Java requires an understanding of object-oriented programming concepts. C is more complex due to memory management and pointer usage. JavaScript is relatively easy but requires knowledge of runtime environments such as Node.js.
+
+## Input Handling
+
+Python and Java provide structured and user-friendly input methods. JavaScript requires additional modules like readline for input handling. C uses scanf, which can be less intuitive and prone to errors if not handled carefully.
+
+## Performance
+
+C offers the highest performance because it is a compiled low-level language. Java also performs well due to compilation into bytecode. Python and JavaScript are interpreted languages and generally have slower execution speeds.
+
+## Code Structure
+
+Java enforces strict structure using classes and methods. Python is flexible and allows for quick implementation. C requires more detailed setup, while JavaScript provides flexibility depending on the environment.
+
+## Conclusion
+
+Each programming language has its strengths and limitations. Python is ideal for simplicity and readability, C for performance, Java for structured development, and JavaScript for flexibility and web-based applications. The choice of language depends on the requirements of the project.
